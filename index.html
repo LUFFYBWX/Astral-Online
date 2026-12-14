@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#101820">
+  <title>Astral Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span><div><strong>ASTRAL ONLINE</strong><small>Protótipo · Etapa 1</small></div></div>
+      <div class="coords" id="coords">X: 0 · Y: 0</div>
+    </header>
+    <section class="game-frame" aria-label="Mundo do jogo">
+      <canvas id="game" aria-label="Mapa de Astral Online"></canvas>
+      <div class="hint" id="hint">WASD / setas para andar</div>
+    </section>
+    <footer class="controls">
+      <div class="help"><span>Movimento em grade</span><small>PC: WASD ou setas · Celular: use o direcional</small></div>
+      <div class="dpad" aria-label="Controles de movimento">
+        <button class="up" data-dir="up" aria-label="Cima">▲</button>
+        <button class="left" data-dir="left" aria-label="Esquerda">◀</button>
+        <button class="down" data-dir="down" aria-label="Baixo">▼</button>
+        <button class="right" data-dir="right" aria-label="Direita">▶</button>
+      </div>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
