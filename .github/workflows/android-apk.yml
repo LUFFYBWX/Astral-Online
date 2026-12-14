@@ -29,13 +29,13 @@ jobs:
       - name: Install Capacitor
         run: npm install
 
+      - name: Generate Android project
+        run: npx cap add android
+
       - name: Prepare web assets
         run: |
           mkdir -p www
           cp index.html style.css game.js www/
-
-      - name: Generate Android project
-        run: npx cap add android
 
       - name: Sync web game
         run: npx cap sync android
