@@ -1,0 +1,8 @@
+{
+  "appId": "com.astralonline.game",
+  "appName": "Astral Online",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  }
+}
